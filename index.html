@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piano Coffee — Сарни</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Piano Coffee</a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link" data-i18n="nav_services">Меню</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="badge" data-i18n="hero_badge">Сарни, вул. Широка, 22</span>
+                <h1 data-i18n="hero_title">Piano Coffee — кава, що надихає</h1>
+                <p data-i18n="hero_desc">Атмосферні кав'ярні у Сарнах, де естетика головного напою поєднується з музичною гармонією, ароматною випічкою та затишком.</p>
+                <div class="hero-btns">
+                    <a href="services.html" class="btn btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+                    <a href="contacts.html" class="btn btn-outline" data-i18n="btn_contacts">Контакти</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2 data-i18n="features_title">Чому обирають нас</h2>
+                    <p data-i18n="features_subtitle">Ми створюємо особливий настрій щодня</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="card feature-card">
+                        <h3 data-i18n="feat_1_title">Висока якість зерен</h3>
+                        <p data-i18n="feat_1_desc">Добірна кава, унікальні мікси, фірмові чаї та освіжаючі напої для вашого гарного дня.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <h3 data-i18n="feat_2_title">Власна випічка</h3>
+                        <p data-i18n="feat_2_desc">«Наполеон», круасани, мусові десерти, горіхові тарти та корисні солодощі.</p>
+                    </div>
+                    <div class="card feature-card">
+                        <h3 data-i18n="feat_3_title">Затишна атмосфера</h3>
+                        <p data-i18n="feat_3_desc">Зручні локації у місті, спеціальні дитячі напої (Kids Latte, «Пінка») та демократичні ціни.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light">
+            <div class="container text-center">
+                <h2 data-i18n="cta_title">Завітайте до нас на каву</h2>
+                <p data-i18n="cta_desc">Працюємо щодня з 08:00 до 23:00. Чекаємо на вас біля старого фонтану та біля ТЦ «ЛьонОк».</p>
+                <a href="contacts.html" class="btn btn-primary" data-i18n="cta_btn">Знайти на карті</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <p class="footer-logo">Piano Coffee</p>
+                <p data-i18n="footer_address">вул. Широка, 22, Сарни, Рівненська область, 34500</p>
+            </div>
+            <div>
+                <p data-i18n="footer_hours">Щодня: 08:00 - 23:00</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/piano.coffee.sarny/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 Piano Coffee. <span data-i18n="rights">Усі права захищено.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
