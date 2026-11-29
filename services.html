@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Piano Coffee</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Piano Coffee</a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link active" data-i18n="nav_services">Меню</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="menu_page_title">Наше меню</h1>
+                <p data-i18n="menu_page_subtitle">Кава, фірмові напої, десерти та випічка власного виробництва</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="menu-grid">
+                    <div class="menu-category">
+                        <h2 data-i18n="cat_drinks">Напої</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_espresso">Еспресо</span>
+                                <span class="item-price">35 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_cappuccino">Капучино</span>
+                                <span class="item-price">50 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_latte">Лате</span>
+                                <span class="item-price">55 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_americano">Американо</span>
+                                <span class="item-price">38 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 data-i18n="cat_kids">Дитячі напої</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_kids_latte">Kids Latte</span>
+                                <span class="item-price">40 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_pinka">Молочний напій «Пінка»</span>
+                                <span class="item-price">30 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h2 data-i18n="cat_bakery">Випічка та десерти</h2>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_croissant">Круасан класичний</span>
+                                <span class="item-price">45 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_napoleon">Десерт «Наполеон»</span>
+                                <span class="item-price">65 грн</span>
+                            </li>
+                            <li class="menu-item">
+                                <span class="item-name" data-i18n="item_tart">Горіховий тарт</span>
+                                <span class="item-price">70 грн</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <p class="footer-logo">Piano Coffee</p>
+                <p data-i18n="footer_address">вул. Широка, 22, Сарни, Рівненська область, 34500</p>
+            </div>
+            <div>
+                <p data-i18n="footer_hours">Щодня: 08:00 - 23:00</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/piano.coffee.sarny/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 Piano Coffee. <span data-i18n="rights">Усі права захищено.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
